@@ -1,0 +1,23 @@
+COMO OBTENER EL EXE SIN INSTALAR VISUAL STUDIO
+
+Este proyecto incluye una compilación automática en GitHub Actions. GitHub compila el launcher en un servidor Windows y te deja descargar el resultado.
+
+PASOS
+1. Entra en https://github.com/ y crea una cuenta o inicia sesión.
+2. Pulsa el + de arriba a la derecha y elige New repository.
+3. Ponle de nombre STREAK-GUNZ-Launcher. Puedes dejarlo Private.
+4. Crea el repositorio.
+5. Descomprime el ZIP del proyecto en tu PC.
+6. Dentro del repositorio en GitHub, usa Add file > Upload files.
+7. Arrastra TODO el contenido de la carpeta STREAK_GUNZ_Launcher, incluida la carpeta oculta .github. Si no ves .github, activa la opción de mostrar archivos ocultos en Windows.
+8. Pulsa Commit changes.
+9. Abre la pestaña Actions del repositorio. Espera a que termine el trabajo “Build STREAK GUNZ Launcher” con un tilde verde.
+10. Entra en esa ejecución y baja hasta Artifacts. Descarga STREAK-GUNZ-Launcher-Windows-x64.
+11. Descomprime el ZIP descargado y ejecuta STREAK_GUNZ_Launcher.exe.
+
+IMPORTANTE
+- No necesitas Visual Studio ni instalar .NET para ejecutar el EXE publicado.
+- Esta es una versión de prueba de interfaz y apertura del juego. El actualizador automático real todavía NO está integrado: el patch.xml no alcanza para conocer con certeza la URL y el protocolo de descarga.
+- El botón OPTIONS permite seleccionar tu Gunz.exe. PLAY lo abre con el argumento /fromlauncher.
+- Website está configurado como https://www.streakgunz.com. Discord queda pendiente de la invitación oficial.
+- No reemplaces ni borres tu launcher actual. Prueba este en una carpeta separada.
